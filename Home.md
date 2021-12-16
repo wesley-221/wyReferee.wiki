@@ -8,7 +8,7 @@ Of course I'm not perfect and I might have missed something, are you missing som
 ## Table of content
 - 1 [Introduction](https://github.com/wesley-221/wyReferee/wiki/1.-Introduction)
 - 2 [Quick start](https://github.com/wesley-221/wyReferee/wiki/2.-Quick-start)
-- 2.1 [Step by step guide](https://github.com/wesley-221/wyReferee/wiki/2.-Step-by-step-guide)
+- 2.1 [Step by step guide](https://github.com/wesley-221/wyReferee/wiki/2.1-Step-by-step-guide)
 - 3 [Settings](https://github.com/wesley-221/wyReferee/wiki/3.-Settings)
 - 4 [Management](https://github.com/wesley-221/wyReferee/wiki/4.-Management)
     - 4.1 [Tournament overview](https://github.com/wesley-221/wyReferee/wiki/4.1-Tournament-overview)
