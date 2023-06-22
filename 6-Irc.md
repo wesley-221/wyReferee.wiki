@@ -1,5 +1,3 @@
-# This page is WIP
-
 ![irc](images/irc/irc.png)
 Now of course, the thing what it is all about- the irc client it self! The client has all the usual irc functionalities such as joining/leaving channels (or starting a DM channel), sending and receiving messages.
 
